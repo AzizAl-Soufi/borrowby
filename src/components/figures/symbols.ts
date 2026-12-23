@@ -41,5 +41,6 @@ export const SYMBOLS: Record<string, () => ReactElement[]> = {
     ...[[19, 68, -35], [27, 62, -35], [77, 68, 35], [69, 62, 35]].map(([x, y, a]) => el('ellipse', { cx: x, cy: y, rx: 6, ry: 3.5, transform: `rotate(${a} ${x} ${y})` }))],
   ch19: () => [circle(48, 43, 27), path('M31 43h5M36 31l3.500 3.500M48 26v5M60 31l-3.500 3.500M65 43h-5M46 43l16-11M43 70v5M53 70v5M34 75h28v5H34z'), circle(48, 44, 3)],
   ch20: () => [path('M24 76V22h54v7H33v47M33 46l17-17M18 76h26M66 29v19M66 48c-5 3-9 7-10 12M66 48c5 3 9 7 10 12'), ingot(53, 60)],
-  cli: () => [path('M20 26h56v44H20zM20 37h56M29 47l8 7-8 7M42 61h13'), circle(26, 31.5, 1.5), circle(32, 31.5, 1.5)]
+  cli: () => [path('M20 26h56v44H20zM20 37h56M29 47l8 7-8 7M42 61h13'), circle(26, 31.5, 1.5), circle(32, 31.5, 1.5)],
+  http01: () => [path('M16 34h20v28H16zM60 34h20v28H60zM22 41h8M66 41h8M36 44h5M45 44h6M55 44h5M36 53h9M49 53h3M56 53h4')]
 };

@@ -1,7 +1,7 @@
 import { expect, test } from '@playwright/test';
 import { seed } from './progress';
 
-const PAGES = ['./', 'learn/rust/', 'learn/parcel-cli/', 'learn/parcel-cli/cli/to-json/', 'learn/rust/intro/run-it/', 'learn/rust/ch01/first-run/', 'learn/rust/ch01/cargo/', 'learn/rust/ch03/moves/', 'privacy/', 'licences/', 'design/'];
+const PAGES = ['./', 'learn/rust/', 'learn/parcel-cli/', 'learn/parcel-cli/cli/to-json/', 'learn/http/', 'learn/http/http01/accept/', 'learn/rust/intro/run-it/', 'learn/rust/ch01/first-run/', 'learn/rust/ch01/cargo/', 'learn/rust/ch03/moves/', 'privacy/', 'licences/', 'design/'];
 
 for (const path of PAGES) {
   test(`${path} loads without errors, foreign requests or sideways scrolling`, async ({ page, baseURL }) => {

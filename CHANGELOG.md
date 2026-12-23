@@ -4,6 +4,7 @@ Versions follow [Semantic Versioning](https://semver.org). While the version sta
 
 ## Unreleased
 
+- New course, HTTP From the Socket Up. Its first chapter has 12 steps and 2 challenges.
 - Borrowby is online at https://azizal-soufi.github.io/borrowby/
 
 ## 0.1.0 (2026-12-23)
