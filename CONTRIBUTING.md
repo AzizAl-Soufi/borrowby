@@ -52,6 +52,8 @@ Whatever tools you use, you are responsible for the text being correct and origi
 
 ## Pull requests
 
+Every change reaches `main` through a pull request, including the maintainer's own. It is merged once the `app` and `lessons` checks pass on GitHub, and its branch is deleted afterwards.
+
 Keep each pull request to one change and explain why it is needed. For a visible change, add screenshots at desktop and phone width, in the dark and the light theme.
 
 ## Licence of your contribution
