@@ -58,6 +58,10 @@ An optional intro and 20 chapters, with 371 steps and 40 challenges in total. Yo
 
 A guided project for after the course. In 14 steps and 2 challenges you build a command-line tool that keeps parcels in a JSON file, with [clap](https://crates.io/crates/clap), [serde](https://crates.io/crates/serde), [thiserror](https://crates.io/crates/thiserror) and [csv](https://crates.io/crates/csv).
 
+### HTTP From the Socket Up
+
+A course for after Learn Rust. You write an HTTP/1.1 server on plain TCP with only the standard library, following [RFC 9110](https://www.rfc-editor.org/rfc/rfc9110) and [RFC 9112](https://www.rfc-editor.org/rfc/rfc9112). The first of eight planned chapters is ready, with 12 steps and 2 challenges: you accept a connection, read lines that arrive in pieces and send a first answer.
+
 ## How a lesson works
 
 - **Steps** teach one idea each, mostly with a coding task and sometimes with a quiz.
@@ -77,7 +81,7 @@ cd exercises
 cargo test --bin ch03_05_use_after_move
 ```
 
-Open the file with the same name in `exercises/src/bin`, and repeat the command until the tests pass. The guided project has its own package in `projects/parcel-cli`. Unsolved files fail on purpose, and code is not synced between the files and the browser.
+Open the file with the same name in `exercises/src/bin`, and repeat the command until the tests pass. The guided project has its own package in `projects/parcel-cli`, and the HTTP course has one in `projects/http`. Unsolved files fail on purpose, and code is not synced between the files and the browser.
 
 ## How lessons are checked
 
