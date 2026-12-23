@@ -1,5 +1,6 @@
 import type { Course } from '../../src/lib/course/types.ts';
 import http01 from './http01.ts';
+import http02 from './http02.ts';
 
 export default {
   id: 'http',
@@ -12,10 +13,10 @@ export default {
   edition: '2024',
   levels: [
     {
-      id: 'connection',
-      name: 'The connection',
-      goal: 'Read and write HTTP on a TCP connection. This is the first of eight planned chapters.',
-      chapters: [http01],
+      id: 'messages',
+      name: 'Requests and answers',
+      goal: 'Read requests from a connection and answer them. Two of eight planned chapters are ready.',
+      chapters: [http01, http02],
     },
   ],
 } satisfies Course;
