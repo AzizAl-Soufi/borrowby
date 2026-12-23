@@ -22,7 +22,7 @@
 
 ## Run it
 
-There is no hosted website yet, so you run Borrowby on your own computer. You need [Node.js](https://nodejs.org) 22.18 or newer.
+Use Borrowby at [azizal-soufi.github.io/borrowby](https://azizal-soufi.github.io/borrowby/), or run it on your own computer. For that you need [Node.js](https://nodejs.org) 22.18 or newer.
 
 ```sh
 git clone https://github.com/AzizAl-Soufi/borrowby.git

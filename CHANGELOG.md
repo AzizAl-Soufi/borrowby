@@ -2,6 +2,10 @@
 
 Versions follow [Semantic Versioning](https://semver.org). While the version starts with 0, a minor release may change anything except lesson ids and saved progress.
 
+## Unreleased
+
+- Borrowby is online at https://azizal-soufi.github.io/borrowby/
+
 ## 0.1.0 (2026-12-23)
 
 First public release.

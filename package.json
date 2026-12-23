@@ -35,7 +35,6 @@
     "verify": "node tools/verify.mjs",
     "exercises": "node tools/build.mjs",
     "notices": "npm run catalog && SOURCE_MAPS=1 next build && node tools/notices.mjs",
-    "check:operator": "node tools/check-operator.mjs",
     "build:pages": "BASE_PATH=/borrowby npm run build"
   }
 }

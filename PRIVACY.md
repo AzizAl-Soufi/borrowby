@@ -1,10 +1,10 @@
 # Privacy
 
-This text is for the Borrowby website, which is not online yet. In a copy that you run on your own computer, only "Your progress" and "Your code" apply.
+This text is for the [Borrowby website](https://azizal-soufi.github.io/borrowby/). In a copy that you run on your own computer, only "Your progress" and "Your code" apply.
 
 Borrowby has no accounts, analytics, advertising or cookies of its own.
 
-**Who is responsible:** the operator named in the website's Impressum, which is linked at the bottom of every page.
+**Who is responsible:** Aziz Al-Soufi, the maintainer of Borrowby. For questions about privacy, [open an issue on GitHub](https://github.com/AzizAl-Soufi/borrowby/issues). Issues are public, so don't include personal data.
 
 **Your progress** is saved in your browser's local storage. It contains the lessons you finished, the code you wrote, your points and your settings. It is not sent to the maintainer. Clearing the site's data in your browser deletes it, and Export saves a copy as a file.
 

@@ -66,4 +66,4 @@ The functions in `src/lib/game/` don't touch the page or the storage, so the uni
 ## Workflows
 
 - `check.yml` runs on pushes to `main` and on pull requests. One job tests the app, and the other verifies all lessons with the latest stable Rust.
-- `pages.yml` publishes the site to GitHub Pages. It only starts by hand, and stops while the operator's details in `src/config/operator.ts` are empty.
+- `pages.yml` publishes the site to GitHub Pages. It only starts by hand.

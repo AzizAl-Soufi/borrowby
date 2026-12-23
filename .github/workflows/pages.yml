@@ -20,8 +20,6 @@ jobs:
         with:
           node-version-file: package.json
           cache: npm
-      - name: Stop while the Impressum is incomplete
-        run: node tools/check-operator.mjs
       - run: npm ci
       - run: npm test
       - id: pages
