@@ -13,6 +13,8 @@ concurrency:
 
 jobs:
   build:
+    # The site is only built from merged code.
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
