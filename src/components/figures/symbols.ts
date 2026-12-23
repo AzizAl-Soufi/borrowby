@@ -47,5 +47,6 @@ export const SYMBOLS: Record<string, () => ReactElement[]> = {
   http03: () => [path('M18 42h60v22H18zM28 42v8M38 42v13M48 42v8M58 42v13M68 42v8M18 26v8M78 26v8M18 30h60')],
   http04: () => [path('M20 24h56v36H46L34 73V60H20zM31 37h34M31 47h20')],
   http05: () => [path('M15 38h16v20H15zM40 38h16v20H40zM65 38h16v20H65zM31 48h9M56 48h9')],
-  http06: () => [path('M33 33h30a15 15 0 0 1 0 30H33a15 15 0 0 1 0-30zM37 27l-6 6 6 6M59 57l6 6-6 6')]
+  http06: () => [path('M33 33h30a15 15 0 0 1 0 30H33a15 15 0 0 1 0-30zM37 27l-6 6 6 6M59 57l6 6-6 6')],
+  http07: () => [path('M20 24h56L55 50v20l-14 6V50zM29 35h38')]
 };
