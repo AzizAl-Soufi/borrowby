@@ -60,7 +60,7 @@ A guided project for after the course. In 14 steps and 2 challenges you build a 
 
 ### HTTP From the Socket Up
 
-A course for after Learn Rust. You write an HTTP/1.1 server on plain TCP with only the standard library, following [RFC 9110](https://www.rfc-editor.org/rfc/rfc9110) and [RFC 9112](https://www.rfc-editor.org/rfc/rfc9112). Four of eight planned chapters are ready, with 49 steps and 8 challenges: Bytes on a connection, A request as a Rust type, Bodies with a known end, and Answers.
+A course for after Learn Rust. You write an HTTP/1.1 server on plain TCP with only the standard library, following [RFC 9110](https://www.rfc-editor.org/rfc/rfc9110) and [RFC 9112](https://www.rfc-editor.org/rfc/rfc9112). Five of eight planned chapters are ready, with 61 steps and 10 challenges: Bytes on a connection, A request as a Rust type, Bodies with a known end, Answers, and Bodies of unknown length.
 
 ## How a lesson works
 

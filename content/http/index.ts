@@ -3,6 +3,7 @@ import http01 from './http01.ts';
 import http02 from './http02.ts';
 import http03 from './http03.ts';
 import http04 from './http04.ts';
+import http05 from './http05.ts';
 
 export default {
   id: 'http',
@@ -17,8 +18,14 @@ export default {
     {
       id: 'messages',
       name: 'Requests and answers',
-      goal: 'Read requests from a connection and answer them. Four of eight planned chapters are ready.',
+      goal: 'Read requests from a connection and answer them.',
       chapters: [http01, http02, http03, http04],
+    },
+    {
+      id: 'server',
+      name: 'A complete server',
+      goal: 'Keep connections open, serve many clients and refuse bad input. Five of eight planned chapters are ready.',
+      chapters: [http05],
     },
   ],
 } satisfies Course;
