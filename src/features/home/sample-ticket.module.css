@@ -1,0 +1,63 @@
+.sample {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-width: 0;
+  padding: var(--space-8);
+  border-left: 1px solid var(--line);
+}
+.sample pre {
+  font-size: 13px;
+  line-height: 20px;
+}
+.ticket {
+  font-size: 15px;
+  line-height: 1.5;
+}
+.switch {
+  display: flex;
+  gap: var(--space-5);
+  margin-bottom: var(--space-4);
+  border-bottom: 1px solid var(--line);
+}
+.switch button {
+  height: 40px;
+  margin-bottom: -1px;
+  padding: 0;
+  background: none;
+  border: 0;
+  border-bottom: 1px solid transparent;
+  color: var(--muted);
+  font-size: var(--text-sm);
+  font-weight: 500;
+  cursor: pointer;
+}
+.switch button:hover {
+  color: var(--fg);
+}
+.switch [aria-pressed='true'] {
+  color: var(--fg);
+  border-bottom-color: var(--fg);
+}
+/* Tall enough for the longer output, so that switching does not move the page. */
+.output {
+  min-height: 308px;
+}
+.output p {
+  margin-bottom: var(--space-2);
+}
+.output pre {
+  margin-bottom: var(--space-3);
+}
+@media (max-width: 1099px) {
+  .sample {
+    border-left: 0;
+    border-top: 1px solid var(--line);
+    min-height: var(--screen);
+  }
+}
+@media (max-width: 599px) {
+  .sample {
+    padding: var(--space-6) var(--space-4);
+  }
+}

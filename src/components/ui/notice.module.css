@@ -1,0 +1,17 @@
+.notice {
+  position: fixed;
+  left: 50%;
+  bottom: 88px;
+  z-index: 30;
+  transform: translateX(-50%);
+  width: max-content;
+  max-width: calc(100% - 32px);
+  padding: var(--space-3) var(--space-4);
+  font-size: var(--text-sm);
+  background: var(--fg);
+  color: var(--bg);
+  border-radius: var(--radius);
+}
+.notice:empty {
+  display: none;
+}

@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Security problem
+    url: https://github.com/AzizAl-Soufi/borrowby/security/advisories/new
+    about: Report it privately, not in a public issue
+  - name: Problem in the Rust Playground
+    url: https://github.com/rust-lang/rust-playground/issues
+    about: The Playground runs the code, and is a separate project

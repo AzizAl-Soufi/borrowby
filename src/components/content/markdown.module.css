@@ -1,0 +1,48 @@
+.unbroken {
+  white-space: nowrap;
+}
+
+.quote {
+  margin: var(--space-6) 0;
+  padding: var(--space-3) 0;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+.quote p {
+  margin: 0;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0 0 var(--space-4);
+  font-size: var(--text-sm);
+  line-height: 1.5;
+}
+.table th,
+.table td {
+  text-align: left;
+  vertical-align: top;
+  padding: var(--space-2) var(--space-3) var(--space-2) 0;
+  border-bottom: 1px solid var(--line);
+}
+.table th {
+  font-weight: 500;
+  color: var(--muted);
+}
+
+.predict {
+  margin: var(--space-6) 0;
+  padding: var(--space-2) 0;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+.predict summary p {
+  margin: var(--space-1) 0 0;
+}
+.predict > div {
+  padding-top: var(--space-3);
+}
+.predict p:last-child {
+  margin-bottom: var(--space-2);
+}

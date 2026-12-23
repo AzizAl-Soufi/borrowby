@@ -1,0 +1,47 @@
+.segments {
+  display: flex;
+  justify-content: center;
+  gap: 3px;
+  min-width: 0;
+}
+.segments a {
+  display: flex;
+  align-items: center;
+  flex: 1 1 0;
+  max-width: 28px;
+  height: 32px;
+}
+.segments i {
+  width: 100%;
+  height: 4px;
+  border-radius: 2px;
+  background: var(--track);
+}
+.segments .challenge {
+  margin-left: var(--space-1);
+}
+.challenge i {
+  height: 8px;
+  background: none;
+  border: 1px solid var(--line-strong);
+}
+.segments a:hover i {
+  background: var(--subtle);
+}
+.segments .done i {
+  background: var(--fg);
+  border-color: var(--fg);
+}
+.segments a[aria-current] i {
+  height: 12px;
+  background: var(--blue);
+  border-color: var(--blue);
+}
+@media (max-width: 599px) {
+  .segments {
+    gap: 2px;
+  }
+  .segments .challenge {
+    margin-left: 2px;
+  }
+}

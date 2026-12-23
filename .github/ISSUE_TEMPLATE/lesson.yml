@@ -1,0 +1,28 @@
+name: Problem in a lesson
+description: Something in a lesson is wrong, unclear or out of date
+labels: [lesson]
+body:
+  - type: input
+    id: lesson
+    attributes:
+      label: Lesson
+      description: The title of the lesson, or its address
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong or unclear?
+    validations:
+      required: true
+  - type: textarea
+    id: code
+    attributes:
+      label: Your code
+      description: Only needed if the problem is about a task or its tests
+      render: rust
+  - type: textarea
+    id: output
+    attributes:
+      label: Compiler or test output
+      render: text

@@ -1,0 +1,79 @@
+.header {
+  display: grid;
+  grid-template-columns: auto minmax(0, 260px) minmax(0, 1fr) auto auto auto auto;
+  grid-template-areas: 'home chapter segments previous next stats theme';
+  align-items: center;
+  column-gap: var(--space-3);
+  min-height: 64px;
+  padding: var(--space-2) var(--space-4);
+  border-bottom: 1px solid var(--line);
+}
+.header .home {
+  grid-area: home;
+  color: var(--fg);
+}
+.chapter {
+  grid-area: chapter;
+  overflow: hidden;
+  font-size: var(--text-sm);
+  font-weight: 600;
+  line-height: 1.35;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+.segments {
+  grid-area: segments;
+}
+.previous {
+  grid-area: previous;
+}
+.next {
+  grid-area: next;
+}
+.stats {
+  grid-area: stats;
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  margin: 0 var(--space-2);
+}
+.xp {
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.theme {
+  grid-area: theme;
+}
+@media (max-width: 1099px) {
+  .header {
+    grid-template-columns: auto minmax(0, 1fr) auto auto;
+    grid-template-areas:
+      'home chapter stats theme'
+      'previous segments segments next';
+    row-gap: var(--space-1);
+  }
+}
+@media (max-width: 860px) {
+  .header {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    column-gap: var(--space-2);
+    padding: var(--space-2) var(--space-3);
+    background: var(--bg);
+  }
+}
+@media (max-width: 599px) {
+  .header {
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    grid-template-areas:
+      'home chapter theme'
+      'segments segments segments'
+      'previous stats next';
+  }
+  .stats {
+    justify-content: center;
+    margin: 0;
+  }
+}

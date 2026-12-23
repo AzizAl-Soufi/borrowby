@@ -1,0 +1,22 @@
+/* Every section fills the screen that is left below the sticky header. */
+.frame {
+  --site-header: 65px;
+  --screen: calc(100svh - var(--site-header));
+  overflow-anchor: none;
+}
+.frame h2 {
+  font-size: 40px;
+  line-height: 1.1;
+  letter-spacing: -0.04em;
+  margin-bottom: var(--space-3);
+  text-wrap: balance;
+}
+@media (max-width: 599px) {
+  /* The name scrolls away and the 40px row of section tabs stays. */
+  .frame {
+    --site-header: 41px;
+  }
+  .frame h2 {
+    font-size: 32px;
+  }
+}

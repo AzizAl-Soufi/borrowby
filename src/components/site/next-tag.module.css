@@ -1,0 +1,6 @@
+.tag {
+  margin-left: var(--space-3);
+  color: var(--blue-text);
+  font-size: var(--text-xs);
+  white-space: nowrap;
+}

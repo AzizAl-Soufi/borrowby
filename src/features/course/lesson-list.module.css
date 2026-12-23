@@ -1,0 +1,63 @@
+.list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border-top: 1px solid var(--line);
+}
+.list li {
+  margin: 0;
+  border-bottom: 1px solid var(--line);
+}
+.row {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  min-height: 44px;
+  padding: var(--space-2);
+  color: var(--fg);
+  text-decoration: none;
+  font-size: var(--text-sm);
+  line-height: 1.4;
+}
+.row:hover,
+.current {
+  background: var(--surface);
+}
+.row > svg {
+  color: var(--muted);
+}
+.current > svg {
+  color: var(--blue-text);
+}
+.title {
+  flex: 1;
+  min-width: 0;
+}
+.xp {
+  min-width: 56px;
+  font-size: var(--text-xs);
+  color: var(--muted);
+  text-align: right;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+.check {
+  width: 16px;
+  flex: none;
+  color: var(--green-text);
+}
+.check svg {
+  display: block;
+}
+@media (max-width: 599px) {
+  .row {
+    gap: var(--space-3);
+    padding: var(--space-2) 0;
+  }
+  .row [title^='Difficulty'] > [aria-hidden] {
+    display: none;
+  }
+  .xp {
+    min-width: 48px;
+  }
+}

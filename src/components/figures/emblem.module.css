@@ -1,0 +1,46 @@
+.emblem {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+.emblem * {
+  vector-effect: non-scaling-stroke;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+}
+.hexagon {
+  fill: var(--surface);
+  stroke: var(--line);
+  stroke-width: 1.5;
+}
+.symbol {
+  fill: none;
+  stroke: var(--emblem-line, var(--subtle));
+  stroke-width: 1.5;
+}
+.started .symbol {
+  stroke: var(--fg);
+}
+.track {
+  fill: none;
+  stroke: var(--blue);
+  stroke-width: 1.5;
+}
+.done .hexagon {
+  fill: var(--fg);
+  stroke: var(--fg);
+}
+.done .symbol {
+  stroke: var(--bg);
+}
+.tickBack {
+  fill: var(--green);
+  stroke: var(--bg);
+  stroke-width: 2;
+}
+.tick {
+  fill: none;
+  stroke: #fff;
+  stroke-width: 1.75;
+}

@@ -1,0 +1,69 @@
+.reward {
+  margin: var(--space-3) 0 var(--space-4);
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  color: var(--fg);
+}
+.reward p {
+  margin: 0;
+  padding: var(--space-2) 0;
+}
+.earned {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1) var(--space-5);
+  align-items: baseline;
+}
+.xp {
+  font-size: 18px;
+}
+.gems {
+  color: var(--amber-text);
+}
+.quest {
+  display: flex;
+  gap: var(--space-2);
+  align-items: center;
+}
+.quest svg {
+  color: var(--green-text);
+}
+.chapter {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-5);
+  align-items: flex-start;
+  padding: var(--space-4) 0;
+  border-top: 1px solid var(--line);
+}
+.chapter .emblem {
+  width: 64px;
+  flex: none;
+}
+.chapter > div {
+  flex: 1;
+  min-width: 200px;
+}
+.chapter h3 {
+  margin-bottom: var(--space-2);
+}
+.chapter dl {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3) var(--space-6);
+  margin: 0;
+}
+.chapter dl div {
+  display: flex;
+  flex-direction: column-reverse;
+}
+.chapter dt {
+  font-size: var(--text-xs);
+  color: var(--muted);
+}
+.chapter dd {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 600;
+  letter-spacing: -0.03em;
+}

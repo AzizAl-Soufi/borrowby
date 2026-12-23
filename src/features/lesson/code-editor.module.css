@@ -1,0 +1,82 @@
+.editor {
+  flex: 1;
+  min-height: 128px;
+  overflow: auto;
+  background: var(--surface);
+}
+.sheet {
+  display: flex;
+  min-width: max-content;
+  min-height: 100%;
+}
+/* The text field and the coloured code must match to the pixel. */
+.gutter,
+.layer pre,
+.layer code,
+.layer textarea {
+  font: 400 var(--code-size) / var(--code-line) var(--font-mono);
+  white-space: pre;
+  tab-size: 4;
+  letter-spacing: 0;
+  font-variant-ligatures: none;
+}
+.gutter {
+  position: sticky;
+  left: 0;
+  z-index: 2;
+  min-width: 48px;
+  padding: var(--space-3) var(--space-3) var(--space-3) var(--space-4);
+  text-align: right;
+  color: var(--subtle);
+  background: var(--surface);
+  user-select: none;
+}
+.layer {
+  display: grid;
+  flex: 1;
+  position: relative;
+}
+.layer pre,
+.layer textarea {
+  grid-area: 1 / 1;
+  margin: 0;
+  padding: var(--space-3) var(--space-8) var(--space-3) var(--space-2);
+  border: 0;
+  border-radius: 0;
+}
+.layer pre {
+  position: relative;
+  overflow: visible;
+  background: none;
+  pointer-events: none;
+}
+.layer textarea {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  height: 100%;
+  resize: none;
+  overflow: hidden;
+  background: transparent;
+  color: transparent;
+  caret-color: var(--fg);
+  outline-offset: -2px;
+}
+.layer textarea::selection {
+  background: color-mix(in srgb, var(--blue) 35%, transparent);
+  color: transparent;
+}
+.activeLine {
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: var(--code-line);
+  background: var(--surface-hover);
+  opacity: 0.6;
+}
+@media (max-width: 860px) {
+  .editor {
+    flex: none;
+    height: 56vh;
+  }
+}

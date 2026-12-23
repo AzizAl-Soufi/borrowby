@@ -1,0 +1,62 @@
+.frame {
+  flex: 1;
+  display: flex;
+  min-height: 0;
+}
+.reading {
+  width: var(--pane, 44%);
+  flex: 0 1 auto;
+  min-width: 0;
+  overflow: auto;
+  padding: var(--space-8) var(--space-8) var(--space-12);
+}
+.divider {
+  position: relative;
+  width: 9px;
+  flex: none;
+  cursor: col-resize;
+  touch-action: none;
+}
+.divider::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  right: 0;
+  width: 1px;
+  background: var(--line);
+}
+.divider:hover::after,
+.divider:focus-visible::after {
+  background: var(--blue);
+}
+.work {
+  flex: 1 0 420px;
+  min-width: 420px;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+}
+@media (max-width: 1099px) {
+  .reading {
+    padding-left: var(--space-6);
+    padding-right: var(--space-6);
+  }
+}
+@media (max-width: 860px) {
+  .frame {
+    flex-direction: column;
+  }
+  .reading {
+    width: auto;
+    padding: var(--space-6) var(--space-4) var(--space-8);
+  }
+  .divider {
+    display: none;
+  }
+  .work {
+    flex: none;
+    min-width: 0;
+    border-top: 1px solid var(--line);
+  }
+}

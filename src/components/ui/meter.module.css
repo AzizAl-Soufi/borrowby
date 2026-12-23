@@ -1,0 +1,31 @@
+.meter {
+  height: 4px;
+  border-radius: 2px;
+  background: var(--track);
+  overflow: hidden;
+}
+.meter i {
+  display: block;
+  height: 100%;
+  background: var(--blue);
+}
+.done i {
+  background: var(--green);
+}
+.busy {
+  position: relative;
+  margin-bottom: var(--space-3);
+}
+.busy i {
+  position: absolute;
+  width: 40%;
+  animation: slide 1.4s ease-in-out infinite;
+}
+@keyframes slide {
+  from {
+    transform: translateX(-100%);
+  }
+  to {
+    transform: translateX(250%);
+  }
+}

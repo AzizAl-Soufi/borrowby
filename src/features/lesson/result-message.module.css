@@ -1,0 +1,17 @@
+.checks {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 var(--space-4);
+}
+.checks li {
+  display: flex;
+  gap: var(--space-3);
+  align-items: center;
+  min-height: 32px;
+  margin: 0;
+  border-bottom: 1px solid var(--line);
+  font-size: var(--text-xs);
+}
+.marked {
+  margin-top: var(--space-3);
+}

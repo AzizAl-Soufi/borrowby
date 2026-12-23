@@ -1,0 +1,126 @@
+.card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  overflow: hidden;
+  scroll-margin-top: calc(var(--site-header) + var(--space-4));
+}
+.quarter {
+  grid-column: span 3;
+}
+.third {
+  grid-column: span 4;
+}
+.half {
+  grid-column: span 6;
+}
+.card:hover,
+.open {
+  border-color: var(--subtle);
+}
+.current {
+  border-color: var(--blue);
+}
+.card:hover {
+  --emblem-line: var(--fg);
+}
+
+/* Two thin lines cross behind the emblem. The height leaves room for the heading and two rows of cards on one screen. */
+.cover {
+  flex: none;
+  display: grid;
+  place-items: center;
+  height: clamp(116px, calc((var(--screen) - 206px) / 2 - 179px), 260px);
+  padding: var(--space-4);
+  border-bottom: 1px solid var(--line);
+  background:
+    linear-gradient(var(--line), var(--line)) center / 100% 1px no-repeat,
+    linear-gradient(var(--line), var(--line)) center / 1px 100% no-repeat,
+    var(--surface);
+}
+.cover svg {
+  width: 84px;
+}
+
+.text {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  padding: var(--space-4);
+}
+.text h3 {
+  margin-bottom: var(--space-1);
+  font-size: 17px;
+  line-height: 1.35;
+}
+/* The button or link covers the card, so that a click anywhere opens it. */
+.text :is(button, a) {
+  padding: 0;
+  background: none;
+  border: 0;
+  color: var(--fg);
+  text-align: left;
+  text-decoration: none;
+  cursor: pointer;
+}
+.text :is(button, a)::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+}
+.text :is(button, a):focus-visible {
+  outline: none;
+}
+.card:has(:is(button, a):focus-visible) {
+  outline: 2px solid var(--blue);
+  outline-offset: 2px;
+}
+.text p {
+  margin-bottom: var(--space-3);
+  text-wrap: pretty;
+}
+.foot {
+  display: flex;
+  align-items: center;
+  margin-top: auto;
+  margin-bottom: var(--space-2);
+  font-size: var(--text-xs);
+  line-height: 1.5;
+}
+.foot svg {
+  margin-left: auto;
+  color: var(--muted);
+}
+.open .foot svg {
+  transform: rotate(180deg);
+}
+
+@media (max-width: 1099px) {
+  .quarter,
+  .third,
+  .half {
+    grid-column: auto;
+  }
+  .cover {
+    height: 120px;
+  }
+}
+@media (max-width: 599px) {
+  .card {
+    flex-direction: row;
+  }
+  .cover {
+    flex: 0 0 104px;
+    height: auto;
+    border-bottom: 0;
+    border-right: 1px solid var(--line);
+  }
+  .cover svg {
+    width: 64px;
+  }
+}

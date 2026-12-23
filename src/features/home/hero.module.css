@@ -1,0 +1,135 @@
+/* A ruled grid with a plus mark at each corner */
+.hero {
+  display: flex;
+  min-height: var(--screen);
+  overflow: hidden;
+  isolation: isolate;
+  border-bottom: 1px solid var(--line);
+}
+.inner {
+  display: grid;
+  padding-top: var(--space-10);
+  padding-bottom: var(--space-10);
+}
+.frame {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  border: 1px solid var(--line);
+}
+/* The top and bottom lines run on to the edges of the screen. */
+.frame::before,
+.frame::after {
+  content: '';
+  position: absolute;
+  left: -100vw;
+  right: -100vw;
+  height: 1px;
+  background: var(--line);
+  z-index: -1;
+}
+.frame::before {
+  top: -1px;
+}
+.frame::after {
+  bottom: -1px;
+}
+
+.plus {
+  position: absolute;
+  width: 15px;
+  height: 15px;
+  z-index: 1;
+}
+.plus::before,
+.plus::after {
+  content: '';
+  position: absolute;
+  background: var(--subtle);
+}
+.plus::before {
+  left: 7px;
+  top: 0;
+  width: 1px;
+  height: 15px;
+}
+.plus::after {
+  top: 7px;
+  left: 0;
+  height: 1px;
+  width: 15px;
+}
+.topLeft {
+  left: -8px;
+  top: -8px;
+}
+.topRight {
+  right: -8px;
+  top: -8px;
+}
+.bottomLeft {
+  left: -8px;
+  bottom: -8px;
+}
+.bottomRight {
+  right: -8px;
+  bottom: -8px;
+}
+
+.pitch {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  min-width: 0;
+  padding: var(--space-10);
+}
+.pitch h1 {
+  font-size: clamp(44px, 5.4vw, 72px);
+  line-height: 1.02;
+  letter-spacing: -0.05em;
+  margin-bottom: var(--space-6);
+  text-wrap: balance;
+}
+.lead {
+  font-size: 18px;
+  line-height: 1.55;
+  color: var(--muted);
+  max-width: 27em;
+  margin-bottom: var(--space-8);
+  text-wrap: pretty;
+}
+.pitch p:last-child {
+  margin: var(--space-4) 0 0;
+}
+
+/* One column: the pitch fills the first screen, the sample ticket the next one. */
+@media (max-width: 1099px) {
+  .frame {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .pitch {
+    min-height: calc(var(--screen) - 82px);
+  }
+}
+@media (max-width: 599px) {
+  .inner {
+    padding-top: var(--space-4);
+    padding-bottom: var(--space-4);
+  }
+  /* 97px is the page header, 34px the padding and lines around the frame. */
+  .pitch {
+    min-height: calc(100svh - 97px - 34px);
+    padding: var(--space-8) var(--space-5);
+  }
+  .pitch h1 {
+    font-size: clamp(40px, 13.5vw, 56px);
+  }
+  .pitch a {
+    width: 100%;
+  }
+  .lead {
+    font-size: var(--text-md);
+    margin-bottom: var(--space-6);
+  }
+}

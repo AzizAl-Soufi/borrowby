@@ -1,0 +1,13 @@
+[package]
+name = "parcel-cli"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+# The same versions as the Rust Playground, so that lessons behave alike in both places.
+[dependencies]
+clap = { version = "=4.6.10", features = ["derive"] }
+csv = "=1.4.0"
+serde = { version = "=1.0.230", features = ["derive"] }
+serde_json = "=1.0.157"
+thiserror = "=2.0.21"

@@ -1,0 +1,41 @@
+{
+  "name": "borrowby",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "dependencies": {
+    "next": "^16.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^22.20.8",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "eslint": "^9.39.5",
+    "eslint-config-next": "^16.5.3",
+    "typescript": "^6.0.3"
+  },
+  "scripts": {
+    "catalog": "node tools/catalog.mjs",
+    "predev": "npm run catalog",
+    "dev": "next dev",
+    "prebuild": "npm run catalog",
+    "build": "next build",
+    "preview": "node tools/preview.mjs",
+    "typecheck": "npm run catalog && next typegen && tsc",
+    "lint": "eslint",
+    "test": "node --test \"tests/unit/*.test.ts\"",
+    "test:e2e": "playwright test",
+    "verify": "node tools/verify.mjs",
+    "exercises": "node tools/build.mjs",
+    "notices": "npm run catalog && SOURCE_MAPS=1 next build && node tools/notices.mjs",
+    "check:operator": "node tools/check-operator.mjs",
+    "build:pages": "BASE_PATH=/borrowby npm run build"
+  }
+}

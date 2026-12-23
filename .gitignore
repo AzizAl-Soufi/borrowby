@@ -1,0 +1,11 @@
+.DS_Store
+_to_delete/
+target/
+node_modules/
+.next/
+out/
+src/generated/
+next-env.d.ts
+*.tsbuildinfo
+playwright-report/
+test-results/

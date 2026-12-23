@@ -1,0 +1,21 @@
+.legal {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--space-3) var(--space-8);
+  padding: var(--space-6) 0;
+}
+.legal:not(:first-child) {
+  border-top: 1px solid var(--line);
+}
+.legal > p:first-child {
+  flex: 1 1 480px;
+  margin: 0;
+  text-wrap: pretty;
+}
+@media (max-width: 599px) {
+  .legal > p:first-child {
+    flex-basis: 100%;
+  }
+}

@@ -1,0 +1,12 @@
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1) var(--space-5);
+  margin: 0;
+}
+.links a {
+  color: var(--muted);
+}
+.links a:hover {
+  color: var(--fg);
+}

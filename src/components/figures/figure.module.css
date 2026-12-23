@@ -1,0 +1,99 @@
+.figure {
+  margin: var(--space-6) 0;
+  padding: var(--space-4);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+.figure svg {
+  display: block;
+  width: 100%;
+  max-width: 460px;
+  height: auto;
+  margin: 0 auto;
+  font: 13px var(--font-mono);
+  font-variant-ligatures: none;
+  fill: var(--fg);
+}
+.figure figcaption {
+  margin-top: var(--space-3);
+  font-size: var(--text-xs);
+  line-height: 1.5;
+  color: var(--muted);
+}
+
+/* Parts of a drawing. The figure files name them. */
+.figure :global(.f-head) {
+  fill: var(--fg);
+  font-weight: 600;
+}
+.figure :global(.f-dim) {
+  fill: var(--muted);
+  font-size: 12px;
+}
+.figure :global(.f-bad) {
+  fill: var(--red-text);
+}
+.figure :global(.f-code) {
+  white-space: pre;
+}
+.figure :global(.f-strong) {
+  fill: var(--fg);
+  font-weight: 600;
+}
+.figure :global(.f-frame) {
+  fill: var(--surface);
+  stroke: var(--line);
+}
+.figure :global(.f-cell) {
+  fill: var(--bg);
+  stroke: var(--line-strong);
+}
+.figure :global(.f-cell.f-off) {
+  fill: none;
+  stroke-dasharray: 3 3;
+}
+.figure :global(.f-heap) {
+  fill: color-mix(in srgb, var(--green) 14%, var(--bg));
+  stroke: var(--green);
+}
+.figure :global(.f-now) {
+  fill: color-mix(in srgb, var(--blue) 18%, var(--bg));
+  stroke: var(--blue);
+  stroke-width: 2;
+}
+.figure :global(.f-band) {
+  fill: var(--surface-hover);
+}
+.figure :global(.f-rule) {
+  stroke: var(--line);
+}
+.figure :global(.f-rule2) {
+  stroke: var(--fg);
+  stroke-width: 1.5;
+}
+.figure :global(.f-wire) {
+  fill: none;
+  stroke: var(--subtle);
+  stroke-width: 1.5;
+}
+.figure :global(.f-ptr) {
+  stroke: var(--fg);
+  stroke-width: 1.5;
+}
+.figure :global(.f-tip) {
+  fill: var(--fg);
+}
+.figure :global(.f-open) {
+  fill: none;
+}
+.figure :global(.f-dash) {
+  stroke-dasharray: 5 4;
+}
+.figure :global(.f-life) {
+  stroke: var(--blue);
+  stroke-width: 3;
+}
+.figure :global(.f-cross) {
+  stroke: var(--red);
+  stroke-width: 1.25;
+}

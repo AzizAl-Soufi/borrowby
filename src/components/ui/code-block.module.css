@@ -1,0 +1,18 @@
+.keyword {
+  color: var(--code-keyword);
+}
+.string {
+  color: var(--code-string);
+}
+.number {
+  color: var(--code-number);
+}
+.type {
+  color: var(--code-type);
+}
+.function {
+  color: var(--code-function);
+}
+.comment {
+  color: var(--code-comment);
+}

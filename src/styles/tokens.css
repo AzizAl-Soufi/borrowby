@@ -1,0 +1,91 @@
+/* Every colour, space and size of the design system. Components use these names and no raw colours. */
+:root {
+  /* Backgrounds, from the page up */
+  --bg: #000;
+  --surface: #0a0a0a;
+  --surface-hover: #1a1a1a;
+  --track: #292929;
+
+  /* Lines */
+  --line: #2e2e2e;
+  --line-strong: #454545;
+
+  /* Text and icons */
+  --fg: #ededed;
+  --muted: #a1a1a1;
+  --subtle: #878787;
+
+  /* Blue marks links, focus, progress and the current position. The others mark a result. */
+  --blue: #0070f3;
+  --blue-text: #52a8ff;
+  --green: #46a758;
+  --green-text: #62c073;
+  --red: #e5484d;
+  --red-text: #ff6166;
+  --amber-text: #f2a700;
+
+  /* Code */
+  --code-keyword: #ff6e9c;
+  --code-string: #62c073;
+  --code-number: #52a8ff;
+  --code-type: #52d6c4;
+  --code-function: #c58af9;
+  --code-comment: #8f8f8f;
+
+  /* Space: the number is the count of 4px steps */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+
+  /* Type */
+  --font-sans: var(--font-geist), system-ui, -apple-system, sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, SFMono-Regular, Menlo, monospace;
+  --text-xs: 13px;
+  --text-sm: 14px;
+  --text-md: 16px;
+  --code-size: 13.5px;
+  --code-line: 22px;
+
+  --radius: 6px;
+  --radius-small: 4px;
+  --content-width: 1120px;
+
+  color-scheme: dark;
+}
+
+[data-theme='light'] {
+  --bg: #fff;
+  --surface: #fafafa;
+  --surface-hover: #f2f2f2;
+  --track: #e6e6e6;
+
+  --line: #eaeaea;
+  --line-strong: #c9c9c9;
+
+  --fg: #171717;
+  --muted: #666;
+  --subtle: #8f8f8f;
+
+  --blue-text: #0060d1;
+  --green-text: #1f7a34;
+  --red-text: #c62a2f;
+  --amber-text: #955000;
+
+  --code-keyword: #bd2864;
+  --code-string: #1f7a34;
+  --code-number: #0060d1;
+  --code-type: #067a6e;
+  --code-function: #7820bc;
+  --code-comment: #666;
+
+  color-scheme: light;
+}
+
+/* Breakpoints, which CSS variables cannot hold: 1099px one column, 860px stacked lesson, 599px phone. */

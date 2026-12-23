@@ -1,0 +1,52 @@
+/* The frame that the editor and the quiz share: a top row, the content, and a bar with the buttons. */
+.pane {
+  flex: 1;
+  min-width: 0;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+}
+.top {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  flex: none;
+  min-height: 49px;
+  padding: var(--space-2) var(--space-3);
+  border-bottom: 1px solid var(--line);
+}
+.bar {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  flex: none;
+  min-height: 64px;
+  padding: var(--space-3) var(--space-4);
+  border-top: 1px solid var(--line);
+  background: var(--bg);
+}
+.spacer {
+  flex: 1;
+}
+@media (max-width: 1099px) {
+  .bar {
+    gap: var(--space-1);
+    padding-left: var(--space-2);
+    padding-right: var(--space-2);
+  }
+  .bar button,
+  .bar a {
+    padding: 0 var(--space-3);
+  }
+  .spacer ~ button {
+    padding: 0 var(--space-2);
+  }
+}
+@media (max-width: 860px) {
+  .bar {
+    position: sticky;
+    bottom: 0;
+    z-index: 4;
+    flex-wrap: wrap;
+  }
+}
